@@ -38,13 +38,25 @@ public class Box {
     public void information() {
         System.out.println("Running the box");
     }
+    
+    // Method to print
+    public void show(){
+        System.out.println("Length is: " + this.l + "\nWidth is: " + this.w + "\nHeight is: " + this.h);
+    }
 
 }
 
  class Main {
     public static void main(String[] args) {
-        Box box = new Box();
-
-        System.out.println(box.l + " " + box.h + " " + box.w);
+        Box box1 = new Box();
+        Box box2 = new Box(10.0);
+        Box box3 = new Box(5.6, 2.4, 10.8);
+        box1.show();
+        System.out.println("==========================================");
+        box2.show();
+        System.out.println("==========================================");
+        box3.show();
+        System.out.println("==========================================");
+        // System.out.println(box.l + " " + box.h + " " + box.w);
     }
 }
