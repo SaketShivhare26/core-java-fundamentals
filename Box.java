@@ -46,6 +46,20 @@ public class Box {
 
 }
 
+// Inherited Class
+ class BoxWeight extends Box{
+    double weight;
+
+    public BoxWeight(){
+        this.weight = -1;
+    }
+
+    public void show(){
+        System.out.println("Weight is: " + this.weight);
+    }
+}
+
+
  class Main {
     public static void main(String[] args) {
         Box box1 = new Box();
@@ -58,5 +72,10 @@ public class Box {
         box3.show();
         System.out.println("==========================================");
         // System.out.println(box.l + " " + box.h + " " + box.w);
+        System.out.println("==========================================");
+        BoxWeight box4 = new BoxWeight();
+        box4.show();
+
+
     }
 }
