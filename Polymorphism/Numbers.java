@@ -3,13 +3,13 @@ package Polymorphism;
 public class Numbers {
     int sum(int a, int b)
     {
-        System.out.println("Sum is :" + a+b);
+        System.out.println("Sum is :" + (a+b));
         return a+b;
     }
 
     int sum(int a, int b, int c)
     {
-        System.out.println("Sum is :" + a+b+c);
+        System.out.println("Sum is :" + (a+b+c));
         return a+b+c;
     }
 

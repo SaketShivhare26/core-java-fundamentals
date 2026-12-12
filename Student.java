@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Student {
 
     private int age;
@@ -10,7 +12,7 @@ public class Student {
         if (age > 0) {
             this.age = age;
         } else {
-            System.out.println("Invalid age");
+            System.out.println("Invalid age: " + age);
         }
     }
 
@@ -23,5 +25,11 @@ public class Student {
 
         s.setAge(-5);
         System.out.println("Age: " + s.getAge());
+        Scanner scn = new Scanner(System.in);
+        System.out.println("Enter Age: ");
+        int age = scn.nextInt();
+        s.setAge(age);
+        System.out.println("Age: " + s.getAge());
+
     }
 }
